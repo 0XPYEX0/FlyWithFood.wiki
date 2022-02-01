@@ -1,4 +1,5 @@
 The statement after "//" is a comment
+You can copy it to the config file
 ```
 {
        "NoCostWhitelist":{  //Will not consume any points to fly in the following dimensions, please pay attention to the format, pay attention to the comma
