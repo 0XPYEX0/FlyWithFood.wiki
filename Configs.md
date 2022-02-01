@@ -58,8 +58,8 @@
                  "End":[
                        //"First end msg",
                        //"Second end msg",
-                       //"Last end msg"
-]
+                       _//"Last end msg"_
+                 ]
             },
             "PlayerOnly":"&cThis command can only executed by a player",  //When sender is not a player, and the command only support for players, the sender will get this.
             "PlayerNotOnline":"&cThe player is not online",  //When the target of the command is not online
