@@ -1,3 +1,4 @@
+The statement after "//" is a comment
 ```
 {
        "NoCostWhitelist":{  //Will not consume any points to fly in the following dimensions, please pay attention to the format, pay attention to the comma
@@ -58,7 +59,7 @@
                  "End":[
                        //"First end msg",
                        //"Second end msg",
-                       _//"Last end msg"_
+                       //"Last end msg"
                  ]
             },
             "PlayerOnly":"&cThis command can only executed by a player",  //When sender is not a player, and the command only support for players, the sender will get this.
