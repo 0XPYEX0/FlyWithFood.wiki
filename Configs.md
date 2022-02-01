@@ -1,4 +1,4 @@
-The statement after "//" is a comment
+The statement after "//" is a comment.
 You can copy it to the config file
 ```
 {
